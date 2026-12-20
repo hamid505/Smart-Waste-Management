@@ -1,0 +1,7 @@
+Model,Accuracy (%),Macro F1,Training Time (seconds),Prediction Time (seconds)
+Random Forest V1,70.75,0.7,2.5,0.2066
+Random Forest V2,70.75,0.7,9.83,0.2712
+SVM V1,69.17,0.67,9.27,1.6744
+SVM V2,68.97,0.66,24.64,4.588
+KNN V1,62.45,0.62,0.01,0.1291
+KNN V2,57.71,0.57,0.02,0.2648
